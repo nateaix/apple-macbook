@@ -3,6 +3,9 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Highlight from './components/Highlight'
 import Showcase from './components/Showcase'
+import XDRSimulator from './components/XDRSimulator'
+import PortsShowcase from './components/PortsShowcase'
+import Customizer from './components/Customizer'
 import Footer from './components/Footer'
 
 import Lenis from 'lenis'
@@ -18,11 +21,14 @@ function raf(time) {
 }
 requestAnimationFrame(raf);
   return (
-    <div>
+    <div className="bg-black overflow-hidden selection:bg-indigo-500 selection:text-white">
       <Navbar/>
       <Hero/>
       <Highlight/>
       <Showcase/>
+      <XDRSimulator/>
+      <PortsShowcase/>
+      <Customizer/>
       <Footer/> 
     </div>
   )
